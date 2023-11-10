@@ -1,6 +1,4 @@
-# NP
-
-### Setup
+## Setup
 
 - Make a new hugo site
 

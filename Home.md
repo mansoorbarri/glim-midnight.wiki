@@ -48,7 +48,7 @@ Variables you should/can change
 - `baseURL`: URL of your website.
 - `title`: this title will be shown as tab name and as `<h1>` on this website.
 - `phrases`: these are the words which are animated under the main title.
-- `links`: these are the links you want to add, you have to mention the name & the url where the button will lead to.
+- `links`: these are the links you want to add, you have to mention the name & the url where the button will lead to. Additionally, you can add `newTab = true` if you want the link to open in the new tab. *by default, it will open the link in the same tab.*
 - `backgroundVideo`: will add a video to your background. The video should be in `/static/` and can be linked in the config as `/{filename}`
 - `backgroundImage`: will add a image in the background. The image should be in `/static/` and can be linked in the config as `/{filename}`
 - `footer`: this will show in the footer of the page
